@@ -1,6 +1,6 @@
-# Laurie Boquet — Massothérapeute à domicile
+# Laurie Boquet — Massothérapeute à Saint-Colomban
 
-Site web vitrine pour **Laurie Boquet**, massothérapeute à domicile desservant Longueuil et les environs.
+Site web vitrine pour **Laurie Boquet**, massothérapeute à Saint-Colomban, au local (118 rue du Galet, J5K 2R4) ou à domicile.
 
 ## Aperçu
 
@@ -11,11 +11,13 @@ Site statique d'une seule page (HTML/CSS/JS) hébergé sur GitHub Pages.
 ## Contenu du site
 
 - **Accueil** — Message d'accueil et appel à l'action
-- **Services** — Massage suédois (technique Denevers), thérapeutique, prénatal et enfants
-- **Tarifs** — 90 $ / 1 h · 120 $ / 1 h 30 · 150 $ / 2 h (+ frais de déplacement)
+- **Services** — Massage suédois (technique Denevers), thérapeutique, prénatal, enfants, lomi-lomi et drainage lymphatique
+- **Tarifs** (+ frais de déplacement à domicile)
+  - Thérapeutique, détente, prénatal : 100 $ / 1 h · 120 $ / 1 h 15 · 140 $ / 1 h 30 · 175 $ / 2 h
+  - Lomi-lomi, drainage lymphatique : 110 $ / 1 h · 130 $ / 1 h 15 · 150 $ / 1 h 30 · 185 $ / 2 h
 - **À propos** — Parcours de Laurie (reconversion depuis les laboratoires, formation à l'école À Fleur de Peau)
 - **Réservation** — Widget Square Appointments intégré
-- **Contact** — Formulaire (Formspree), téléphone (514) 578-7804, WhatsApp, zone de service
+- **Contact** — Formulaire (Formspree), téléphone (514) 578-7804, WhatsApp, adresse du local
 - **Réseaux sociaux** — Liens Facebook et Instagram dans la barre de navigation
 
 ## Technologies
@@ -41,6 +43,7 @@ Site statique d'une seule page (HTML/CSS/JS) hébergé sur GitHub Pages.
 ├── CNAME                   # Domaine personnalisé (laurieboquetmasso.com)
 ├── sitemap.xml             # Plan du site pour les moteurs de recherche
 ├── robots.txt              # Directives pour les robots d'indexation
+├── llms.txt                # Résumé du site pour les assistants IA (à tenir à jour avec les tarifs)
 └── README.md
 ```
 
@@ -77,7 +80,7 @@ Le domaine `laurieboquetmasso.com` est enregistré chez **Namecheap** et pointé
 
 ## Contact
 
-**Laurie Boquet** · Massothérapeute à domicile
-Longueuil & environs
+**Laurie Boquet** · Massothérapeute au local ou à domicile
+118 rue du Galet, Saint-Colomban (Québec) J5K 2R4
 (514) 578-7804
 Formation : École À Fleur de Peau, Montréal
